@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: waha-api
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheck:
+      path: /health
+      timeoutSeconds: 10
+      
+  - type: cron
+    name: keep-waha-alive
+    schedule: "*/10 * * * *"
+    buildCommand: "echo 'Starting keep alive'"
+    startCommand: "curl -f https://waha-api.onrender.com/health || exit 1"
