@@ -1,0 +1,3 @@
+## 2025-05-14 - README as the Primary UI for Infrastructure Templates
+**Learning:** In repositories that serve as deployment templates (infrastructure-only), the README.md is the primary user interface. Traditional micro-UX (buttons, forms) is replaced by documentation clarity. "Deploy to Render" buttons and explicit "Quick Links" to service endpoints (Dashboard, Swagger) significantly reduce friction and cognitive load for the user.
+**Action:** When working on deployment templates, always ensure there is a one-click deployment button and a clear section for "How to access the service" with placeholder URLs.
