@@ -12,4 +12,4 @@ services:
     name: keep-waha-alive
     schedule: "*/10 * * * *"
     buildCommand: "echo 'Starting keep alive'"
-    startCommand: "curl -f https://waha-api.onrender.com/health || exit 1"
+    startCommand: "curl -f http://waha-api:3000/health || exit 1"
