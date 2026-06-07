@@ -1,0 +1,3 @@
+## 2026-05-30 - Cost Transparency and Deployment Accessibility
+**Learning:** When providing infrastructure-as-code templates (like `render.yaml`), it's critical for UX to explicitly mention if automated keep-alive mechanisms (like Cron Jobs) incur costs. Users on a free tier might be surprised by charges. Additionally, using accessible "Deploy to Render" buttons with `title` attributes significantly lowers the barrier to entry while maintaining a11y.
+**Action:** Always include a "Keep Online" section in deployment READMEs that highlights both paid (built-in) and free (external like UptimeRobot) options. Use descriptive tooltips for deployment buttons.
