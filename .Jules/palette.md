@@ -1,0 +1,3 @@
+## 2026-05-30 - Onboarding Transparency and Accessibility
+**Learning:** For infrastructure templates like this WAHA setup, the README is the primary UI. Users on free tiers (like Render's) are sensitive to unexpected costs. Transparently identifying paid features (like Cron Jobs) and providing free alternatives (UptimeRobot) significantly improves trust and UX. Additionally, a clear "Deploy to Render" button with proper accessibility titles ensures a smooth and inclusive onboarding flow.
+**Action:** Always include a "Deploy to Render" button with a title attribute and explicitly label any cost-incurring automation in the documentation.
