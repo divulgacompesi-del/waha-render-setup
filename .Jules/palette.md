@@ -1,0 +1,3 @@
+## 2026-05-30 - README as UI and Cost Transparency
+**Learning:** In infrastructure-only repositories (templates), the README.md is the primary user interface. UX in this context means providing immediate "action" buttons (like Deploy to Render) and clear post-deployment guidance. Additionally, when documentation suggests features that incur costs (like Render Cron Jobs), it is a critical UX transparency requirement to highlight these costs and provide free alternatives for a friction-less experience.
+**Action:** Always include "Deploy" buttons with descriptive accessibility titles and ensure that any feature with cost implications is clearly marked with a warning and accompanied by free workarounds where possible.
