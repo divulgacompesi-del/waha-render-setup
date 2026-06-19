@@ -1,0 +1,3 @@
+## 2026-06-17 - Enhancing Deployment Templates for Infrastructure-as-Code
+**Learning:** For deployment templates (like Render or Vercel buttons), the README is the primary UI. Providing immediate "Quick Links" to expected service endpoints (Dashboard, Swagger) significantly reduces post-deployment friction. Additionally, transparency regarding platform costs (e.g., Cron Jobs on Render) is critical for a positive developer UX, especially when targeting free-tier users.
+**Action:** Always include deep links to service features and clear cost/limitations warnings when creating or modifying deployment documentation.
