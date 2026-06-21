@@ -1,0 +1,3 @@
+## 2026-06-17 - UX Transparency and Accessibility in Deployment Templates
+**Learning:** In infrastructure-as-code or template repositories, the README is the primary UI. Explicitly stating costs for "keep-alive" features (like Render Cron Jobs) is crucial for trust. Additionally, providing tooltips for icon-only buttons (like the "Deploy to Render" SVG) via Markdown title attributes improves screen reader context and hover discovery.
+**Action:** Always check for hidden costs in infrastructure templates and provide free alternatives. Use `[![Alt](SVG_URL "Title")](LINK)` for deployment buttons.
