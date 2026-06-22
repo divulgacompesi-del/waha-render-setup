@@ -1,0 +1,3 @@
+## 2026-06-17 - Enhancing Deployment Transparency and UX
+**Learning:** For deployment templates on platforms like Render, providing a "Deploy to Render" button significantly reduces friction. Additionally, transparency regarding costs for automated keep-alive mechanisms (like Cron Jobs) is crucial for user trust, especially when targeting free-tier users. Providing free alternatives (e.g., UptimeRobot) improves the overall UX for all user segments.
+**Action:** Always include one-click deployment buttons and explicitly mention any platform-specific costs with suggested free alternatives in the README of template repositories.
