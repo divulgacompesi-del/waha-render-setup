@@ -1,0 +1,3 @@
+## 2026-06-17 - Improve deployment UX and transparency
+**Learning:** For deployment templates, the documentation (README.md) *is* the primary user interface. Transparency regarding platform costs for "keep-alive" mechanisms is crucial for a positive user experience, especially for users targeting free tiers. Accessibility in documentation can be improved by adding `title` attributes to markdown image links to provide context for screen readers and tooltips for visual users.
+**Action:** Always provide cost disclosures for automated background tasks (like Cron Jobs) and suggest free alternatives. Use descriptive tooltips for important action buttons like "Deploy to Render".
