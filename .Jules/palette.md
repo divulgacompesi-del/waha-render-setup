@@ -1,0 +1,3 @@
+## 2026-06-17 - [Pricing Transparency and Deployment Automation UX]
+**Learning:** When documentation includes automated keep-alive mechanisms (like Cron Jobs) that incur costs on a platform, it is critical for UX transparency to explicitly mention these costs and suggest free alternatives (e.g., UptimeRobot) for free-tier users. Additionally, for 'Deploy to Render' buttons, explicitly including the repository URL is required to ensure a direct and reliable automated deployment flow.
+**Action:** Add a "Manter o Bot Online" section to the README with pricing transparency and alternatives, and use the full `?repo=...` parameter for the deployment button.
