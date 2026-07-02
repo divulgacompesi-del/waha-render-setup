@@ -1,0 +1,3 @@
+## 2026-06-17 - Transparência de Custos em Modelos de Implantação
+**Learning:** Documentar mecanismos automáticos de keep-alive (como Cron Jobs) que geram custos inesperados é crucial para a confiança do usuário. Em plataformas como o Render, onde serviços "Free" têm limitações claras, oferecer alternativas gratuitas (ex: UptimeRobot) melhora significativamente a experiência de desenvolvedores que buscam soluções de baixo custo.
+**Action:** Sempre verificar se as ferramentas de infraestrutura sugeridas no README têm custos associados e, se sim, destacar isso claramente usando alertas visuais e sugerir alternativas gratuitas.
